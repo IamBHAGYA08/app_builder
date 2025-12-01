@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ColorfulTodo</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <!-- Application Header -->
+    <header>
+        <h1>ColorfulTodo</h1>
+    </header>
+
+    <!-- Main Section: Task Input -->
+    <section aria-labelledby="add-task-heading">
+        <h2 id="add-task-heading" class="visually-hidden">Add New Task</h2>
+        <form id="task-form" aria-describedby="task-form-description">
+            <p id="task-form-description" class="visually-hidden">Enter a task and press Add to include it in your todo list.</p>
+            <label for="new-task" class="visually-hidden">New Task</label>
+            <input type="text" id="new-task" name="new-task" placeholder="What needs to be done?" aria-label="New task" required />
+            <button type="submit" aria-label="Add task">Add</button>
+        </form>
+    </section>
+
+    <!-- Task List -->
+    <main>
+        <ul id="task-list" aria-live="polite" aria-label="Todo items"></ul>
+    </main>
+
+    <!-- Footer: Filters and Dark Mode -->
+    <footer>
+        <nav aria-label="Todo filters">
+            <button type="button" data-filter="all" aria-pressed="true">All</button>
+            <button type="button" data-filter="active" aria-pressed="false">Active</button>
+            <button type="button" data-filter="completed" aria-pressed="false">Completed</button>
+        </nav>
+        <button id="dark-mode-toggle" type="button" aria-pressed="false" aria-label="Toggle dark mode">
+            🌙
+        </button>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
